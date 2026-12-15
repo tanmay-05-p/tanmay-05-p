@@ -70,7 +70,7 @@ An AI-powered surveillance system designed to detect potential threats and suppo
 
 *Final-year BE Computer Engineering Project.*
 
-🔗 **[View Project on GitHub](https://github.com/tanmay-05-p/SecureVisionAI)*
+🔗 **[View Project on GitHub](https://github.com/tanmay-05-p/SecureVisionAI)**
 
 ---
 
