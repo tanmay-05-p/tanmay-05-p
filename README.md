@@ -62,15 +62,15 @@ A web-based application developed to simplify software bug reporting, tracking, 
 
 An AI-powered surveillance system designed to detect potential threats and support emergency response.
 
-- Detects potential threat objects using YOLO.
+- Detects potential threat objects using YOLOv8.
 - Captures evidence snapshots of detected events.
-- Uses a backend for detection and event management.
+- Uses a Java Spring Boot backend for detection record management.
 
-**Technologies:** Python, YOLO, Java, Spring Boot, MySQL
+**Technologies:** Python, YOLOv8, OpenCV, Java, Spring Boot, MySQL
 
 *Final-year BE Computer Engineering Project.*
 
-**Technologies:** Python, YOLO, Java, Spring Boot, MySQL
+🔗 **[View Project on GitHub](https://github.com/tanmay-05-p/SecureVisionAI)*
 
 ---
 
