@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Tanmay Pansare - GitHub Profile Banner">
+</p>
+
 # Hi, I'm Tanmay Pansare 👋
 
 ### Computer Engineering Student | Java Developer | Aspiring Software Engineer
