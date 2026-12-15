@@ -74,6 +74,8 @@ An AI-powered surveillance system designed to detect potential threats and suppo
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-05-p&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=tanmay-05-p&theme=tokyonight&hide_border=true)
+
 ---
 
 ## 🤝 Connect With Me
@@ -83,5 +85,7 @@ An AI-powered surveillance system designed to detect potential threats and suppo
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pansaretanmay0805@gmail.com)
 
 ---
+
+![Profile Views](https://komarev.com/ghpvc/?username=tanmay-05-p&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS)
 
 ⭐ *Thanks for visiting my GitHub profile!*
