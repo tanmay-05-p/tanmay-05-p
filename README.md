@@ -48,13 +48,15 @@
 
 ### 1. Bug Tracking System
 
-A web-based application developed to manage and track software bugs efficiently.
+A web-based application developed to simplify software bug reporting, tracking, and management.
 
-- Add, view and manage bug reports.
-- Dashboard to monitor bug information.
+- Add, view, update, and delete bug reports.
+- Interactive dashboard to monitor bug information.
 - Export bug records in CSV format.
 
-**Technologies:** Java, Spring Boot, MySQL, HTML, CSS
+**Technologies:** Java, Spring Boot, Spring Data JPA, MySQL, HTML, CSS, Thymeleaf
+
+🔗 **[View Project on GitHub](https://github.com/tanmay-05-p/BugTrackingSystem)**
 
 ### 2. Secure Vision AI
 
@@ -63,6 +65,10 @@ An AI-powered surveillance system designed to detect potential threats and suppo
 - Detects potential threat objects using YOLO.
 - Captures evidence snapshots of detected events.
 - Uses a backend for detection and event management.
+
+**Technologies:** Python, YOLO, Java, Spring Boot, MySQL
+
+*Final-year BE Computer Engineering Project.*
 
 **Technologies:** Python, YOLO, Java, Spring Boot, MySQL
 
