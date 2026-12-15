@@ -1,92 +1,83 @@
-# Hi there, I'm Tanmay Pansare! 👋
+# Hi, I'm Tanmay Pansare 👋
 
 ### Computer Engineering Student | Java Developer | Aspiring Software Engineer
 
-Welcome to my GitHub profile! I'm a Computer Engineering student passionate about software development, backend technologies, and Artificial Intelligence.
-
-I enjoy building practical applications, solving programming problems, and continuously learning new technologies.
+💻 Passionate about building software applications and solving real-world problems through technology.
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Pursuing BE in Computer Engineering.
-- 💻 Interested in Java Development and Software Engineering.
-- 🌱 Currently strengthening my skills in Java, Spring Boot, Python, and Data Structures & Algorithms.
-- 🤖 Exploring Artificial Intelligence and Computer Vision.
-- 🔨 Building real-world software development projects.
-- 🎯 Aspiring to become a Software Engineer.
+- 🎓 BE Computer Engineering Student
+- 💡 Interested in Java Development, Backend Development and AI
+- 🌱 Currently strengthening my skills in Java, Spring Boot and Data Structures
+- 🛠️ Building practical projects using modern technologies
+- 🎯 Aspiring to become a Software Engineer
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Tech Stack
 
 **Programming Languages**
 
-Java | Python | SQL
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Backend Development**
+**Frameworks & Technologies**
 
-Spring Boot | REST APIs
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Database**
+**Tools**
 
-MySQL
-
-**Web Technologies**
-
-HTML | CSS
-
-**Developer Tools**
-
-Git | GitHub | Postman | Eclipse / Spring Tool Suite
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 
 ---
 
-## 💡 Featured Projects
+## 📌 Featured Projects
 
 ### 1. Bug Tracking System
+
 A web-based application developed to manage and track software bugs efficiently.
+
+- Add, view and manage bug reports.
+- Dashboard to monitor bug information.
+- Export bug records in CSV format.
 
 **Technologies:** Java, Spring Boot, MySQL, HTML, CSS
 
-**Key Features:**
-- Add and manage software bugs.
-- View and track reported issues.
-- Dashboard for bug management.
-- Export bug reports in CSV format.
-
 ### 2. Secure Vision AI
-An AI-powered surveillance system designed to detect potential threats using computer vision.
+
+An AI-powered surveillance system designed to detect potential threats and support emergency response.
+
+- Detects potential threat objects using YOLO.
+- Captures evidence snapshots of detected events.
+- Uses a backend for detection and event management.
 
 **Technologies:** Python, YOLO, Java, Spring Boot, MySQL
 
-**Key Features:**
-- AI-based threat object detection.
-- Evidence snapshot generation.
-- Detection event management.
-- Backend integration for storing detection records.
-
 ---
 
-## 📚 Currently Learning
+## 📊 GitHub Activity
 
-- Advanced Java and Spring Boot
-- Data Structures and Algorithms
-- Backend Development
-- Artificial Intelligence
-- Software Engineering Concepts
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tanmay-05-p&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-05-p&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Tanmay Pansare](https://linkedin.com/in/tanmay-pansare-baa904378/)
-- 📧 Email: [pansaretanmay0805@gmail.com](mailto:pansaretanmay0805@gmail.com)
-- 🐙 GitHub: [tanmay-05-p](https://github.com/tanmay-05-p)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanmay-pansare-baa904378/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pansaretanmay0805@gmail.com)
 
 ---
 
-### ⭐ Thanks for visiting my profile!
-
-I'm always interested in learning, building, and exploring new technologies.
+⭐ *Thanks for visiting my GitHub profile!*
